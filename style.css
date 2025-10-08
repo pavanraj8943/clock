@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.main {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(121, 83, 83);
+}
+
+.submain {
+    width: 70%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.out {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+} 
+
+.in {
+    width: 290px;
+    height: 290px;
+    border-radius: 100%;
+    color: rgb(45, 132, 209);
+    background-color: white;
+    position: relative;
+    border: 1px solid rgb(247, 123, 123);
+}
+
+.center {
+    width: 7px;
+    height: 7px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+
+
+.in .num{
+    --rotation:0;
+     position: absolute;
+     width: 100%;
+     height: 100%;
+     text-align: center;
+     transform: rotate(var(--rotation));
+}
+
+.in .number1{--rotation:30deg;}
+.in .number2{--rotation:60deg;}
+.in .number3{--rotation:90deg;}
+.in .number4{--rotation:120deg;}
+.in .number5{--rotation:150deg;}
+.in .number6{--rotation:180deg;}
+.in .number7{--rotation:210deg;}
+.in .number8{--rotation:240deg;}
+.in .number9{--rotation:270deg;}
+.in .number10{--rotation:300deg;}
+.in .number11{--rotation:330deg;}
+
+.in .hand{
+    width: 7px;
+    height: 43%;
+    bottom: 50%;
+    left: 50%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.664);
+}
+.in .seond{
+    
+}
