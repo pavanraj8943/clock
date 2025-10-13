@@ -23,6 +23,7 @@ function clock() {
     setRotate(handhr, hurRatio)
     setRotate(handmin, minRatio)
     setRotate(handsec, secRatio)
+    updateClock(hours, minutes, seconds);
 }
 
 
