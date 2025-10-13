@@ -34,12 +34,43 @@ function setRotate(ele, rotation) {
 
 function updateClock(hours,minutes,seconds) {
     let setDigital = (n) => (n < 10 ? "0" + n : n);
-    let add = hours >= 12 ? "PM" : "AM";
+    let  add = hours >= 12 ? "PM" : "AM";
     let displayHour = hours % 12 || 12;
     digitalHand.textContent = `${setDigital(displayHour)}:${setDigital(minutes)}:${setDigital(seconds)} ${add}`;
+          
+ 
+   
 }
 clock()
 
+
+const menu = document.getElementById('menu');
+
+  window.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+
+   
+    menu.style.top = e.pageY + 'px';
+    menu.style.left = e.pageX + 'px';
+    menu.style.display = 'block';
+  });
+
+  window.addEventListener('click', function() {
+    menu.style.display = 'none';
+  });
+
+
+  document.getElementById('copy').addEventListener("click",()=>{
+
+
+  });
+
+
+
+  document.getElementById('').addEventListener("click",()=>{
+
+    
+  });
 
 
 

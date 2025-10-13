@@ -153,12 +153,43 @@
 .box {
     margin-top: 20px;
     width: 300px;
-    height: 80px;
+    height: 40px;
     display: flex;
+    border: 2px solid white;
+    border-radius: 30px;
     justify-content: center;
     align-items: center;
-    color: red;
+    color: rgba(255, 0, 0, 0.856);
     font-size: 30px;
     font-weight: 500;
     font-family: "Be Vietnam Pro", sans-serif;
+
 }
+
+  #menu {
+    position: absolute;
+    background: rgb(255, 252, 252);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+     display: none;
+    z-index: 1000;
+    border-radius: 5px;
+    padding: 0;
+  }
+
+  #menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 5px 0;
+  }
+
+  #menu li {
+    padding: 10px 15px;
+    cursor: pointer;
+  }
+
+  #menu li:hover {
+    color: rgb(238, 10, 10);
+  }
+  h1{
+    color: aliceblue;
+  }
